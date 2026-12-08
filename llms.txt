@@ -1,0 +1,21 @@
+# Bohdan Opolonskyi
+
+> Senior Product Manager for growth and monetisation, with 8 years in product (since 2018) at Kiwi.com and Make. Based in Brno, Czech Republic. Results below are team results, with Bohdan as the product manager.
+
+Focus areas: monetisation and pricing, experimentation and conversion optimisation (A/B testing, CRO), self-service automation, web platforms and CMS migration, product strategy.
+
+Highlights:
+- Kiwi.com: built the Kiwi.com Guarantee into a paid ancillary earning seven-figure profit a year; grew self-service for flight disruptions from about 10% to about 80% of cases, removing 80% of manual support interactions; about 35% more Guarantee sales from a well-timed offer before travel.
+- Make (make.com): signup rate lifted from 16% to 26% of prospect sessions and website leads grew 106% (FY25 to FY26) through an experimentation practice built from zero (20+ A/B tests); led the move from Contentful to Webflow and a full redesign, live on the planned date with no SEO or conversion loss.
+
+## Case studies
+
+- [Kiwi.com Guarantee: build it, sell it, automate the rebooking](https://bohdan-opolonskyi.vercel.app/work/kiwi-guarantee): unbundling protection into a paid product, selling it after booking, and self-service for flight disruptions.
+- [make.com: from a marketing site to a product](https://bohdan-opolonskyi.vercel.app/work/website-as-product): strategy, experimentation and honest measurement for the website.
+- [make.com redesign and CMS migration](https://bohdan-opolonskyi.vercel.app/work/website-redesign): platform choice, a middle-path redesign and a launch without losses.
+
+## About
+
+- [About Bohdan](https://bohdan-opolonskyi.vercel.app/about): background in engineering and operations, how he works, tools and education.
+- [CV (PDF)](https://bohdan-opolonskyi.vercel.app/assets/Bohdan_Opolonskyi_CV.pdf)
+- [LinkedIn](https://www.linkedin.com/in/bohdan-opolonskyi/)

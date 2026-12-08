@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /work/_template.html
+Disallow: /cv/
+
+Sitemap: https://bohdan-opolonskyi.vercel.app/sitemap.xml

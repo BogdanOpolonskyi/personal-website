@@ -1,0 +1,4 @@
+# Source-only files that are not part of the published site
+*.md
+content/
+work/_template.html
